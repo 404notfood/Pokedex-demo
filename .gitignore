@@ -1,0 +1,23 @@
+# Config locale — copier api/config.example.php → api/config.php
+/api/config.php
+
+# Logs Laragon / PHP
+error_log
+/api/error_log
+
+# IDE
+.idea/
+.vscode/
+.cursor/
+
+# OS (Windows / macOS)
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Overrides JSON locaux (rocket.json et giovanni.json restent versionnés)
+/data/*.local.json
+
+# Exports MySQL (les schémas sql/*.sql restent versionnés)
+/dumps/
+*.sql.gz

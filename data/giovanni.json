@@ -1,0 +1,33 @@
+{
+  "updated_at": "2026-04-30",
+  "event_fr": "Steeled Resolve : envahissement",
+  "source_url": "https://leekduck.com/rocket-lineups/",
+  "note_fr": "Le 3ᵉ Pokémon de Giovanni change à chaque événement. Relance php api/sync_giovanni.php pour recharger ce fichier.",
+  "lineup": {
+    "slot1": {
+      "slug": "persian",
+      "shadow": true
+    },
+    "slot2": [
+      { "slug": "rhyperior", "shadow": true },
+      { "slug": "kangaskhan", "shadow": true },
+      { "slug": "nidoking", "shadow": true },
+      { "slug": "machamp", "shadow": true }
+    ],
+    "slot3_current": {
+      "slug": "landorus-incarnate",
+      "shadow": true,
+      "since": "2026-04-30",
+      "note_fr": "Légendaire Ombre actuel — Forme Avatar de Fulguris"
+    },
+    "slot3_history": [
+      { "slug": "mewtwo", "until": "2026-03" },
+      { "slug": "shadow-lugia", "until": "2025-12" }
+    ]
+  },
+  "counters_by_slot": {
+    "slot1": ["machamp", "lucario", "conkeldurr", "terrakion", "buzzwole", "hariyama", "breloom", "poliwrath", "staraptor", "ursaluna"],
+    "slot2": ["swampert", "kyogre", "excadrill", "garchomp", "machamp", "lucario", "magnezone", "gardevoir", "mewtwo", "landorus-incarnate"],
+    "slot3": ["gardevoir", "sylveon", "mamoswine", "darmanitan-galar-standard", "glaceon", "mewtwo", "togekiss", "abomasnow", "kyogre", "swampert"]
+  }
+}

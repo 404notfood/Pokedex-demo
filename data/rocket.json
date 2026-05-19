@@ -1,0 +1,566 @@
+{
+  "opponents": [
+    {
+      "slug": "grunt-normal",
+      "role": "grunt",
+      "title": "Sbire Normal",
+      "type": "normal",
+      "gender": "male",
+      "taunt_fr": "Être normal ne veut pas dire faible.",
+      "weakness_types": ["fighting"],
+      "tips_fr": "Les sbires n'utilisent pas de bouclier sur les attaques chargées. Privilégie le type Combat.",
+      "lineups": [
+        ["glameow", "meowth", "bibarel"],
+        ["stantler", "purugly", "stantler"],
+        ["teddiursa", "rattata", "ursaring"]
+      ],
+      "counters": [
+        { "slug": "machamp", "name": "Machoc", "types": ["fighting"], "note": "Combat ×1,6" },
+        { "slug": "lucario", "name": "Lucario", "types": ["fighting"], "note": "Très rapide" },
+        { "slug": "conkeldurr", "name": "Bétochef", "types": ["fighting"], "note": "Gros dégâts" },
+        { "slug": "terrakion", "name": "Terrakium", "types": ["fighting", "rock"], "note": "Alternative puissante" }
+      ],
+      "sort_order": 10
+    },
+    {
+      "slug": "grunt-fire",
+      "role": "grunt",
+      "title": "Sbire Feu",
+      "type": "fire",
+      "gender": "female",
+      "taunt_fr": "Tu sais à quelle température peut monter le souffle des Pokémon Feu ?",
+      "weakness_types": ["water", "ground", "rock"],
+      "tips_fr": "Eau est le plus sûr contre une équipe 100 % Feu.",
+      "lineups": [
+        ["chimchar", "houndoom", "darmanitan"],
+        ["darumaka", "monferno", "houndoom"],
+        ["infernape", "infernape", "infernape"]
+      ],
+      "counters": [
+        { "slug": "swampert", "name": "Laggron", "types": ["water", "ground"], "note": "Eau + résiste" },
+        { "slug": "blastoise", "name": "Tortank", "types": ["water"], "note": "Classique" },
+        { "slug": "kyogre", "name": "Kyogre", "types": ["water"], "note": "Raid / légendaire" },
+        { "slug": "greninja", "name": "Amphinobi", "types": ["water", "dark"], "note": "Rapide" }
+      ],
+      "sort_order": 20
+    },
+    {
+      "slug": "grunt-water-female",
+      "role": "grunt",
+      "title": "Sbire Eau (femme)",
+      "type": "water",
+      "gender": "female",
+      "taunt_fr": "Ces eaux sont traîtresses !",
+      "weakness_types": ["electric", "grass"],
+      "tips_fr": "Électrik ou Plante selon les Pokémon envoyés (attention aux types doubles).",
+      "lineups": [
+        ["piplup", "crawdaunt", "empoleon"],
+        ["totodile", "prinplup", "wailord"],
+        ["whiscash", "whiscash", "whiscash"]
+      ],
+      "counters": [
+        { "slug": "magnezone", "name": "Magnézone", "types": ["electric", "steel"], "note": "Électrik" },
+        { "slug": "electivire", "name": "Élekable", "types": ["electric"], "note": "Gros dégâts" },
+        { "slug": "kartana", "name": "Katagami", "types": ["grass", "steel"], "note": "Plante ultra efficace" },
+        { "slug": "venusaur", "name": "Florizarre", "types": ["grass", "poison"], "note": "Plante classique" }
+      ],
+      "sort_order": 30
+    },
+    {
+      "slug": "grunt-water-male",
+      "role": "grunt",
+      "title": "Sbire Eau (homme)",
+      "type": "water",
+      "gender": "male",
+      "taunt_fr": "Ces eaux sont traîtresses !",
+      "weakness_types": ["electric", "grass"],
+      "tips_fr": "Souvent 3 Magicarpe → Léviator en dernier. Garde un Électrik sous la main.",
+      "lineups": [
+        ["magikarp", "magikarp", "magikarp"],
+        ["magikarp", "magikarp", "gyarados"]
+      ],
+      "counters": [
+        { "slug": "magnezone", "name": "Magnézone", "types": ["electric"], "note": "Contre Léviator" },
+        { "slug": "raikou", "name": "Raikou", "types": ["electric"], "note": "Très efficace" },
+        { "slug": "venusaur", "name": "Florizarre", "types": ["grass"], "note": "Plante" }
+      ],
+      "sort_order": 31
+    },
+    {
+      "slug": "grunt-electric",
+      "role": "grunt",
+      "title": "Sbire Électrik",
+      "type": "electric",
+      "gender": "female",
+      "taunt_fr": "Prépare-toi à prendre une décharge !",
+      "weakness_types": ["ground"],
+      "tips_fr": "Sol immunise contre Électrik : c'est le meilleur choix.",
+      "lineups": [
+        ["blitzle", "geodude", "ampharos"],
+        ["joltik", "electabuzz", "galvantula"],
+        ["mareep", "voltorb", "luxray"]
+      ],
+      "counters": [
+        { "slug": "garchomp", "name": "Carchacrok", "types": ["ground", "dragon"], "note": "Sol ×2" },
+        { "slug": "excadrill", "name": "Minotaupe", "types": ["ground", "steel"], "note": "Rapide" },
+        { "slug": "rhyperior", "name": "Rhinastoc", "types": ["ground", "rock"], "note": "Tank" },
+        { "slug": "landorus", "name": "Fulguris", "types": ["ground", "flying"], "note": "Légendaire" }
+      ],
+      "sort_order": 40
+    },
+    {
+      "slug": "grunt-grass",
+      "role": "grunt",
+      "title": "Sbire Plante",
+      "type": "grass",
+      "gender": "male",
+      "taunt_fr": "Ne t'embrouille pas avec nous !",
+      "weakness_types": ["fire", "ice", "flying", "poison", "bug"],
+      "tips_fr": "Feu et Glace sont les plus fiables.",
+      "lineups": [
+        ["snover", "ferrothorn", "meganium"],
+        ["turtwig", "grotle", "cacturne"],
+        ["torterra", "torterra", "torterra"]
+      ],
+      "counters": [
+        { "slug": "charizard", "name": "Dracaufeu", "types": ["fire", "flying"], "note": "Feu" },
+        { "slug": "blaziken", "name": "Braségali", "types": ["fire", "fighting"], "note": "Feu + Combat" },
+        { "slug": "darmanitan-galar", "name": "Darumacho de Galar", "types": ["ice"], "note": "Glace" },
+        { "slug": "moltres", "name": "Sulfura", "types": ["fire", "flying"], "note": "Légendaire" }
+      ],
+      "sort_order": 50
+    },
+    {
+      "slug": "grunt-ice",
+      "role": "grunt",
+      "title": "Sbire Glace",
+      "type": "ice",
+      "gender": "female",
+      "taunt_fr": "Tu vas être gelé sur place.",
+      "weakness_types": ["fire", "fighting", "rock", "steel"],
+      "tips_fr": "Certains utilisent des attaques Eau : le Combat est souvent plus sûr que le Feu.",
+      "lineups": [
+        ["snorunt", "ninetales-alola", "abomasnow"],
+        ["swinub", "froslass", "froslass"],
+        ["glalie", "glalie", "glalie"]
+      ],
+      "counters": [
+        { "slug": "machamp", "name": "Machoc", "types": ["fighting"], "note": "Combat" },
+        { "slug": "lucario", "name": "Lucario", "types": ["fighting", "steel"], "note": "Combat + acier" },
+        { "slug": "flareon", "name": "Pyroli", "types": ["fire"], "note": "Feu si pas d'attaques Eau" },
+        { "slug": "metagross", "name": "Métalosse", "types": ["steel", "psychic"], "note": "Acier" }
+      ],
+      "sort_order": 60
+    },
+    {
+      "slug": "grunt-fighting",
+      "role": "grunt",
+      "title": "Sbire Combat",
+      "type": "fighting",
+      "gender": "female",
+      "taunt_fr": "Ce corps musclé n'est pas que pour faire joli !",
+      "weakness_types": ["flying", "psychic", "fairy"],
+      "tips_fr": "Vol et Psy sont excellents. Attention aux types doubles.",
+      "lineups": [
+        ["sneasel", "hitmonchan", "infernape"],
+        ["machop", "hitmonlee", "machamp"],
+        ["makuhita", "hitmontop", "toxicroak"]
+      ],
+      "counters": [
+        { "slug": "mewtwo", "name": "Mewtwo", "types": ["psychic"], "note": "Psy puissant" },
+        { "slug": "espeon", "name": "Mentali", "types": ["psychic"], "note": "Psy" },
+        { "slug": "honchkrow", "name": "Corboss", "types": ["dark", "flying"], "note": "Vol" },
+        { "slug": "gardevoir", "name": "Gardevoir", "types": ["psychic", "fairy"], "note": "Psy / Fée" }
+      ],
+      "sort_order": 70
+    },
+    {
+      "slug": "grunt-poison",
+      "role": "grunt",
+      "title": "Sbire Poison",
+      "type": "poison",
+      "gender": "female",
+      "taunt_fr": "Enroulé et prêt à frapper !",
+      "weakness_types": ["ground", "psychic"],
+      "tips_fr": "Sol est le plus efficace contre Poison pur.",
+      "lineups": [
+        ["foongus", "nidorina", "amoonguss"],
+        ["sneasel", "nidorino", "toxicroak"],
+        ["weezing", "weezing", "weezing"]
+      ],
+      "counters": [
+        { "slug": "garchomp", "name": "Carchacrok", "types": ["ground", "dragon"], "note": "Sol" },
+        { "slug": "excadrill", "name": "Minotaupe", "types": ["ground"], "note": "Sol rapide" },
+        { "slug": "rhyperior", "name": "Rhinastoc", "types": ["ground", "rock"], "note": "Sol tank" },
+        { "slug": "mewtwo", "name": "Mewtwo", "types": ["psychic"], "note": "Psy" }
+      ],
+      "sort_order": 80
+    },
+    {
+      "slug": "grunt-ground",
+      "role": "grunt",
+      "title": "Sbire Sol",
+      "type": "ground",
+      "gender": "male",
+      "taunt_fr": "Tu vas être écrasé dans le sol !",
+      "weakness_types": ["water", "grass", "ice"],
+      "tips_fr": "Plante et Eau couvrent la plupart des équipes Sol.",
+      "lineups": [
+        ["diglett-alola", "rhyhorn", "quagsire"],
+        ["drilbur", "torterra", "torterra"],
+        ["wooper", "whiscash", "whiscash"]
+      ],
+      "counters": [
+        { "slug": "kartana", "name": "Katagami", "types": ["grass", "steel"], "note": "Plante" },
+        { "slug": "blastoise", "name": "Tortank", "types": ["water"], "note": "Eau" },
+        { "slug": "greninja", "name": "Amphinobi", "types": ["water", "dark"], "note": "Eau rapide" },
+        { "slug": "venusaur", "name": "Florizarre", "types": ["grass"], "note": "Plante" }
+      ],
+      "sort_order": 90
+    },
+    {
+      "slug": "grunt-flying",
+      "role": "grunt",
+      "title": "Sbire Vol",
+      "type": "flying",
+      "gender": "female",
+      "taunt_fr": "Affronte mes Pokémon Vol !",
+      "weakness_types": ["electric", "rock", "ice"],
+      "tips_fr": "Électrik et Roche sont les meilleurs choix.",
+      "lineups": [
+        ["pidgey", "gligar", "dragonite"],
+        ["starly", "staravia", "pidgeot"],
+        ["skarmory", "skarmory", "skarmory"]
+      ],
+      "counters": [
+        { "slug": "zapdos", "name": "Électhor", "types": ["electric", "flying"], "note": "Électrik" },
+        { "slug": "regirock", "name": "Regirock", "types": ["rock"], "note": "Roche" },
+        { "slug": "magnezone", "name": "Magnézone", "types": ["electric", "steel"], "note": "Électrik" },
+        { "slug": "tyranitar", "name": "Tyranocif", "types": ["rock", "dark"], "note": "Roche" }
+      ],
+      "sort_order": 100
+    },
+    {
+      "slug": "grunt-psychic",
+      "role": "grunt",
+      "title": "Sbire Psy",
+      "type": "psychic",
+      "gender": "male",
+      "taunt_fr": "Tu as peur du pouvoir invisible des Pokémon Psy ?",
+      "weakness_types": ["bug", "dark", "ghost"],
+      "tips_fr": "Ténèbres et Spectre sont très efficaces.",
+      "lineups": [
+        ["gothita", "gothorita", "gallade"],
+        ["solosis", "ralts", "metagross"],
+        ["wobbuffet", "reuniclus", "reuniclus"]
+      ],
+      "counters": [
+        { "slug": "darkrai", "name": "Darkrai", "types": ["dark"], "note": "Ténèbres" },
+        { "slug": "gengar", "name": "Ectoplasma", "types": ["ghost", "poison"], "note": "Spectre" },
+        { "slug": "pheromosa", "name": "Cancrelove", "types": ["bug", "fighting"], "note": "Insecte" },
+        { "slug": "hydreigon", "name": "Trioxhydre", "types": ["dark", "dragon"], "note": "Ténèbres" }
+      ],
+      "sort_order": 110
+    },
+    {
+      "slug": "grunt-bug",
+      "role": "grunt",
+      "title": "Sbire Insecte",
+      "type": "bug",
+      "gender": "male",
+      "taunt_fr": "En avant, mes super Pokémon Insecte !",
+      "weakness_types": ["fire", "flying", "rock"],
+      "tips_fr": "Feu est le plus simple contre une équipe Insecte.",
+      "lineups": [
+        ["dwebble", "shuckle", "beedrill"],
+        ["scyther", "skorupi", "forretress"],
+        ["shuckle", "weedle", "scizor"]
+      ],
+      "counters": [
+        { "slug": "charizard", "name": "Dracaufeu", "types": ["fire", "flying"], "note": "Feu" },
+        { "slug": "blaziken", "name": "Braségali", "types": ["fire", "fighting"], "note": "Feu" },
+        { "slug": "darmanitan", "name": "Darumacho", "types": ["fire"], "note": "Feu pur" },
+        { "slug": "moltres", "name": "Sulfura", "types": ["fire", "flying"], "note": "Légendaire" }
+      ],
+      "sort_order": 120
+    },
+    {
+      "slug": "grunt-rock",
+      "role": "grunt",
+      "title": "Sbire Roche",
+      "type": "rock",
+      "gender": "male",
+      "taunt_fr": "C'est parti, on va rouler !",
+      "weakness_types": ["water", "grass", "fighting", "ground", "steel"],
+      "tips_fr": "Combat et Eau sont les plus fiables.",
+      "lineups": [
+        ["cranidos", "anorith", "bastiodon"],
+        ["onix", "graveler", "golem"],
+        ["shieldon", "lileep", "rampardos"]
+      ],
+      "counters": [
+        { "slug": "machamp", "name": "Machoc", "types": ["fighting"], "note": "Combat" },
+        { "slug": "swampert", "name": "Laggron", "types": ["water", "ground"], "note": "Eau" },
+        { "slug": "greninja", "name": "Amphinobi", "types": ["water"], "note": "Eau rapide" },
+        { "slug": "kyogre", "name": "Kyogre", "types": ["water"], "note": "Légendaire" }
+      ],
+      "sort_order": 130
+    },
+    {
+      "slug": "grunt-ghost",
+      "role": "grunt",
+      "title": "Sbire Spectre",
+      "type": "ghost",
+      "gender": "male",
+      "taunt_fr": "Ke… ke… ke… ke… ke… ke…",
+      "weakness_types": ["ghost", "dark"],
+      "tips_fr": "Ténèbres et Spectre : double efficacité.",
+      "lineups": [
+        ["drifloon", "banette", "marowak-alola"],
+        ["golett", "dusclops", "froslass"],
+        ["misdreavus", "golett", "gengar"]
+      ],
+      "counters": [
+        { "slug": "darkrai", "name": "Darkrai", "types": ["dark"], "note": "Ténèbres" },
+        { "slug": "gengar", "name": "Ectoplasma", "types": ["ghost", "poison"], "note": "Spectre" },
+        { "slug": "hydreigon", "name": "Trioxhydre", "types": ["dark", "dragon"], "note": "Ténèbres" },
+        { "slug": "tyranitar", "name": "Tyranocif", "types": ["dark", "rock"], "note": "Ténèbres" }
+      ],
+      "sort_order": 140
+    },
+    {
+      "slug": "grunt-dragon",
+      "role": "grunt",
+      "title": "Sbire Dragon",
+      "type": "dragon",
+      "gender": "female",
+      "taunt_fr": "ROAR ! … Alors, ça en imposait ?",
+      "weakness_types": ["ice", "dragon", "fairy"],
+      "tips_fr": "Glace et Fée sont ultra efficaces.",
+      "lineups": [
+        ["bagon", "exeggutor-alola", "dragonite"],
+        ["dratini", "dragonair", "garchomp"],
+        ["gible", "gabite", "salamence"]
+      ],
+      "counters": [
+        { "slug": "gardevoir", "name": "Gardevoir", "types": ["psychic", "fairy"], "note": "Fée" },
+        { "slug": "sylveon", "name": "Nymphali", "types": ["fairy"], "note": "Fée" },
+        { "slug": "darmanitan-galar", "name": "Darumacho de Galar", "types": ["ice"], "note": "Glace" },
+        { "slug": "mamoswine", "name": "Mammochon", "types": ["ice", "ground"], "note": "Glace" }
+      ],
+      "sort_order": 150
+    },
+    {
+      "slug": "grunt-dark",
+      "role": "grunt",
+      "title": "Sbire Ténèbres",
+      "type": "dark",
+      "gender": "female",
+      "taunt_fr": "Là où il y a de la lumière, il y a aussi de l'ombre.",
+      "weakness_types": ["fighting", "bug", "fairy"],
+      "tips_fr": "Fée et Combat ; attention aux types doubles (Ténébres/Poison).",
+      "lineups": [
+        ["rattata-alola", "raticate-alola", "muk-alola"],
+        ["houndour", "muk-alola", "skuntank"],
+        ["stunky", "stunky", "stunky"]
+      ],
+      "counters": [
+        { "slug": "gardevoir", "name": "Gardevoir", "types": ["fairy", "psychic"], "note": "Fée" },
+        { "slug": "sylveon", "name": "Nymphali", "types": ["fairy"], "note": "Fée" },
+        { "slug": "garchomp", "name": "Carchacrok", "types": ["ground", "dragon"], "note": "Sol vs Muk" },
+        { "slug": "lucario", "name": "Lucario", "types": ["fighting", "steel"], "note": "Combat" }
+      ],
+      "sort_order": 160
+    },
+    {
+      "slug": "grunt-steel",
+      "role": "grunt",
+      "title": "Sbire Acier",
+      "type": "steel",
+      "gender": "male",
+      "taunt_fr": "Tu n'as aucune chance face à ma volonté de fer !",
+      "weakness_types": ["fire", "fighting", "ground"],
+      "tips_fr": "Feu est le plus direct contre Acier.",
+      "lineups": [
+        ["sandshrew-alola", "lairon", "sandslash-alola"],
+        ["ferroseed", "metang", "empoleon"],
+        ["skarmory", "skarmory", "scizor"]
+      ],
+      "counters": [
+        { "slug": "charizard", "name": "Dracaufeu", "types": ["fire", "flying"], "note": "Feu" },
+        { "slug": "blaziken", "name": "Braségali", "types": ["fire", "fighting"], "note": "Feu + Combat" },
+        { "slug": "flareon", "name": "Pyroli", "types": ["fire"], "note": "Feu pur" },
+        { "slug": "reshiram", "name": "Reshiram", "types": ["fire", "dragon"], "note": "Légendaire" }
+      ],
+      "sort_order": 170
+    },
+    {
+      "slug": "grunt-fairy",
+      "role": "grunt",
+      "title": "Sbire Fée",
+      "type": "fairy",
+      "gender": "female",
+      "taunt_fr": "Regarde mes adorables Pokémon !",
+      "weakness_types": ["poison", "steel"],
+      "tips_fr": "Certains ont un second type : emmène Poison ET Feu si possible.",
+      "lineups": [
+        ["vulpix-alola", "granbull", "ninetales-alola"],
+        ["mawile", "kirlia", "gardevoir"],
+        ["ralts", "snubbull", "granbull"]
+      ],
+      "counters": [
+        { "slug": "metagross", "name": "Métalosse", "types": ["steel", "psychic"], "note": "Acier" },
+        { "slug": "dialga", "name": "Dialga", "types": ["steel", "dragon"], "note": "Acier" },
+        { "slug": "gengar", "name": "Ectoplasma", "types": ["ghost", "poison"], "note": "Poison" },
+        { "slug": "moltres", "name": "Sulfura", "types": ["fire", "flying"], "note": "Feu (types doubles)" }
+      ],
+      "sort_order": 180
+    },
+    {
+      "slug": "grunt-mixed-female",
+      "role": "grunt",
+      "title": "Sbire mixte (femme)",
+      "type": "mixed",
+      "gender": "female",
+      "taunt_fr": "La victoire, c'est pour les gagnants.",
+      "weakness_types": ["fighting", "electric", "fairy", "steel"],
+      "tips_fr": "Équipe mixte : prévois Combat (Ronflex), Électrik (Léviador) et Fée/Acier (Gardevoir).",
+      "lineups": [
+        ["snorlax", "gardevoir", "dragonite"],
+        ["poliwrath", "gyarados", "gyarados"],
+        ["snorlax", "snorlax", "snorlax"]
+      ],
+      "counters": [
+        { "slug": "machamp", "name": "Machoc", "types": ["fighting"], "note": "Vs Ronflex" },
+        { "slug": "magnezone", "name": "Magnézone", "types": ["electric"], "note": "Vs Léviador / Poliwrath" },
+        { "slug": "gardevoir", "name": "Gardevoir", "types": ["fairy", "psychic"], "note": "Vs Gardevoir / Dracolosse" },
+        { "slug": "metagross", "name": "Métalosse", "types": ["steel", "psychic"], "note": "Vs Gardevoir" }
+      ],
+      "sort_order": 190
+    },
+    {
+      "slug": "grunt-mixed-male",
+      "role": "grunt",
+      "title": "Sbire mixte (homme)",
+      "type": "mixed",
+      "gender": "male",
+      "taunt_fr": "La victoire, c'est pour les gagnants.",
+      "weakness_types": ["grass", "fire", "water"],
+      "tips_fr": "Pokémon de départ : Plante, Feu et Eau s'affrontent. Emporte les trois types.",
+      "lineups": [
+        ["mudkip", "combusken", "blaziken"],
+        ["torchic", "grovyle", "sceptile"],
+        ["treecko", "marshtomp", "swampert"]
+      ],
+      "counters": [
+        { "slug": "venusaur", "name": "Florizarre", "types": ["grass"], "note": "Vs Eau" },
+        { "slug": "charizard", "name": "Dracaufeu", "types": ["fire"], "note": "Vs Plante" },
+        { "slug": "swampert", "name": "Laggron", "types": ["water", "ground"], "note": "Vs Feu" }
+      ],
+      "sort_order": 191
+    },
+    {
+      "slug": "grunt-decoy",
+      "role": "decoy",
+      "title": "Sbire leurre",
+      "type": "mixed",
+      "gender": "female",
+      "taunt_fr": "Je t'ai eu, morveux.",
+      "weakness_types": ["fire", "fighting"],
+      "tips_fr": "Apparaît parfois à la place de Giovanni. Feu + Combat.",
+      "lineups": [
+        ["bellsprout", "raticate", "raticate"],
+        ["weepinbell", "snorlax", "snorlax"]
+      ],
+      "counters": [
+        { "slug": "charizard", "name": "Dracaufeu", "types": ["fire"], "note": "Vs Plante" },
+        { "slug": "machamp", "name": "Machoc", "types": ["fighting"], "note": "Vs Normal / Ronflex" }
+      ],
+      "sort_order": 195
+    },
+    {
+      "slug": "leader-cliff",
+      "role": "leader",
+      "title": "Cliff",
+      "type": "mixed",
+      "gender": null,
+      "taunt_fr": "Ma force vient de ma loyauté envers la Team Rocket.",
+      "weakness_types": ["water", "grass", "fighting", "steel"],
+      "tips_fr": "Utilise des boucliers sur tes attaques chargées. Change selon son premier Pokémon.",
+      "lineups": [
+        ["aerodactyl", "cradily", "tyranitar"],
+        ["aerodactyl", "cradily", "tyranitar"]
+      ],
+      "counters": [
+        { "slug": "metagross", "name": "Métalosse", "types": ["steel", "psychic"], "note": "Vs Aéroptéryx (Roche)" },
+        { "slug": "swampert", "name": "Laggron", "types": ["water", "ground"], "note": "Vs Tyranocif" },
+        { "slug": "machamp", "name": "Machoc", "types": ["fighting"], "note": "Vs Tyranocif" },
+        { "slug": "kyogre", "name": "Kyogre", "types": ["water"], "note": "Eau puissant" }
+      ],
+      "sort_order": 200
+    },
+    {
+      "slug": "leader-arlo",
+      "role": "leader",
+      "title": "Arlo",
+      "type": "mixed",
+      "gender": null,
+      "taunt_fr": "Il est temps d'apprendre ta place dans ce monde.",
+      "weakness_types": ["fire", "electric", "ice", "rock"],
+      "tips_fr": "Insecte / Vol / Ténèbres selon la rotation. Garde Feu et Roche.",
+      "lineups": [
+        ["scyther", "crobat", "sharpedo"],
+        ["scyther", "crobat", "mandibuzz"]
+      ],
+      "counters": [
+        { "slug": "charizard", "name": "Dracaufeu", "types": ["fire", "flying"], "note": "Vs Insécateur" },
+        { "slug": "magnezone", "name": "Magnézone", "types": ["electric"], "note": "Vs Nostenfer" },
+        { "slug": "tyranitar", "name": "Tyranocif", "types": ["rock", "dark"], "note": "Vs Nostenfer" },
+        { "slug": "raikou", "name": "Raikou", "types": ["electric"], "note": "Vs Sharpedo" }
+      ],
+      "sort_order": 210
+    },
+    {
+      "slug": "leader-sierra",
+      "role": "leader",
+      "title": "Sierra",
+      "type": "mixed",
+      "gender": null,
+      "taunt_fr": "Je t'envie : tu vas t'offrir un combat contre moi !",
+      "weakness_types": ["fighting", "fairy", "fire"],
+      "tips_fr": "Glace / Ténèbres / Poison. Combat et Fée sont essentiels.",
+      "lineups": [
+        ["sneasel", "hypno", "houndoom"],
+        ["sneasel", "mawile", "weavile"]
+      ],
+      "counters": [
+        { "slug": "machamp", "name": "Machoc", "types": ["fighting"], "note": "Vs Dimoret / Galeking" },
+        { "slug": "gardevoir", "name": "Gardevoir", "types": ["fairy", "psychic"], "note": "Vs Démolosse" },
+        { "slug": "lucario", "name": "Lucario", "types": ["fighting", "steel"], "note": "Vs Mysdibule" },
+        { "slug": "moltres", "name": "Sulfura", "types": ["fire", "flying"], "note": "Feu" }
+      ],
+      "sort_order": 220
+    },
+    {
+      "slug": "boss-giovanni",
+      "role": "boss",
+      "title": "Giovanni",
+      "type": "mixed",
+      "gender": null,
+      "taunt_fr": "Je ne tolérerai pas ton ingérence.",
+      "weakness_types": ["fighting", "water", "grass", "fairy"],
+      "tips_fr": "2 boucliers. Le 3ᵉ Pokémon change selon l'événement (souvent légendaire Ombre).",
+      "lineups": [
+        ["persian", "nidoking", "mewtwo"],
+        ["persian", "nidoking", "regirock"]
+      ],
+      "counters": [
+        { "slug": "machamp", "name": "Machoc", "types": ["fighting"], "note": "Vs Persian" },
+        { "slug": "swampert", "name": "Laggron", "types": ["water", "ground"], "note": "Vs Nidoking" },
+        { "slug": "gardevoir", "name": "Gardevoir", "types": ["fairy", "psychic"], "note": "Vs Mewtwo Ombre" },
+        { "slug": "darkrai", "name": "Darkrai", "types": ["dark"], "note": "Vs Mewtwo Ombre (Psy)" }
+      ],
+      "sort_order": 300
+    }
+  ]
+}
